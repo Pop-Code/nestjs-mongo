@@ -748,10 +748,10 @@
     path-to-regexp "8.4.2"
     tslib "2.9.1"
 
-"@nestjs/platform-express@12.5.0":
-  version "12.5.0"
-  resolved "https://registry.yarnpkg.com/@nestjs/platform-express/-/platform-express-12.5.0.tgz#87cab25d363c95547848eb0fc26415077fbd63f7"
-  integrity sha512-wTPC2Eixk5Y0acgZuepl55pwoVwaJvMQhLm0AoerkRnZlYBox27/XDpGEiNZJRWPOUxSEqWEWuGWrFym1V0MZw==
+"@nestjs/platform-express@12.6.2":
+  version "12.6.2"
+  resolved "https://registry.yarnpkg.com/@nestjs/platform-express/-/platform-express-12.6.2.tgz#9c8fd11377617d66de3ee0431b6a3563f7ea1780"
+  integrity sha512-du03Em5PuqPzIswonCi7yzWHgvgLB7qT4ObqFTbhzHAn8L/Lh32a/Dlo6/2MHO9menUXSL0bh0Dz20iGg728Qg==
   dependencies:
     cors "2.8.6"
     express "5.3.0"
